@@ -10,6 +10,18 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 ---
 <section class="entries" markdown="1">
 
+#### ==Sun, 15 Nov 2026 — 23:18==
+
+
+I’m still a kid, for God’s sake. Life ought to have been much, much simpler. Human interactions ought to have been much, much lighter. But no. Of course not.
+
+I’ve found myself tangled in this convoluted web of expectations, scripts and friendships. And the deeper I get into it, the less real any of it seems. I’m so through with it all. Every week brings me down, only for something or the other to happen that gets me hopeful all over again. I thought I’d made peace with a few folks midway through the week, but today, it’s all gone awry again. And the real issue, my dear reader, is that now it's leaving scars.
+
+I really can’t keep doing this to myself. Nah. Fuck it. I’ll do everything myself. By myself. I made the mistake of reaching out to people when I needed help, yet again, and I think I’ll do away with that too. No others, no help. I don’t particularly care if it burns me out. At least it’ll be on me. And that’s something I can digest.
+
+#### ==Fri, 13 Nov 2026 — 23:08==
+
+What a year this week has been. Sigh.
 #### ==Sun, 08 Nov 2026 — 02:31==
 
 >'Paper has more patience than people' 
