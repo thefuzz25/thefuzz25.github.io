@@ -10,6 +10,14 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 ---
 <section class="entries" markdown="1">
 
+#### ==Thu, 19 Nov 2026 — 03:36==
+
+>"Heavy is the head that wears the crown, may God forgive when he's looking down."
+
+The past couple of days have been brutal. Unfathomably brutal. No sleep, all work and not to mention the endsems that are heading towards absolute ruins. But this ain't the moment to buckle and look for a shoulder to cry on (no matter how much I feel like it). 
+
+Chin up buddy, you'll suffer, yes, but you'll get through it.
+
 #### ==Sun, 15 Nov 2026 — 23:18==
 
 
