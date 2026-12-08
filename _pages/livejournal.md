@@ -9,6 +9,27 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 
 ---
 <section class="entries" markdown="1">
+#### ==Tue, 08 Dec 2026 — 09:27==
+
+First normal start to a day in such a long time. Alarm rings at 4:50. Up at 5. Shoes on at 5:30. 5K done by 7. Bathe and breakfast by 8. And onto work by 9. 
+
+Good stuff.
+
+#### ==Mon, 07 Dec 2026 — 18:26==
+
+He asked,
+
+> Will you continue?
+
+And I said _yes_.
+
+Not because of the people who complete me, but because of those who'll bring it crashing down.
+
+#### ==Sat, 05 Dec 2026 — 02:57==
+
+And I did get through it, eventually.
+
+Everything in the past one week did end up in absolute ruins but it was all worth it. +1's said it was always about damage control rather than actually managing the drive. And it was. To take decisions at a moment's notice is something that couldn't have been taught better than actually being in that moment. Phew.
 
 #### ==Thu, 19 Nov 2026 — 03:36==
 
