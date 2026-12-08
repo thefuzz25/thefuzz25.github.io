@@ -223,4 +223,4 @@ to cover it.
 
 ---
 
-[^1]: This poem began with a writing prompt about repeating a single line five times, allowing its meaning to change with each return. It eventually found its way to _Ya’aburnee_, an Arabic expression loosely meaning “you bury me”; a wish to die before someone you love, so as never to have to endure their absence.
+[^1]: This poem began with a writing prompt about repeating a single line five times, allowing its meaning to change with each return. It eventually found its way to _Ya’aburnee_, an Arabic expression loosely meaning “you bury me”; a wish to die before someone you love, so as never to have to endure their absence. This is what came out of it.
