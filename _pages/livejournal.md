@@ -22,7 +22,7 @@ Of everyone in general, and of one person in particular.
 
 Over the past five or six months, he seems to have achieved almost everything I had set out to. He has the girl, the laurel from the hall, the rapport with the office, the respect of the seniors, a (so, so) well-deserved trip after Day 6. Everything, seemingly.
 
-Meanwhile, here I am, on the final day, all alone, sitting in the office, having worked from the day's start till well after nightfall. Every day. Every single day.
+Meanwhile, here I am, all alone, sitting in the office, having worked from the day's start till well after nightfall. Every day. Every single day.
 
 The hall hates me. Whatever little respect I might have had is gone. No friends left anywhere. The girl, and everything that comes with her, still fictitious.
 
@@ -30,7 +30,7 @@ And still, I am here.
 
 Still in the office.
 
-Still working.
+Still alone.
 
 *I hate it all. So much.*
 
