@@ -32,7 +32,7 @@ Still in the office.
 
 Still working.
 
-*What a miserable bargain this has turned out to be. I hate it. So much.*
+*I hate it all. So much.*
 
 #### ==Tue, 08 Dec 2026 — 09:27==
 
