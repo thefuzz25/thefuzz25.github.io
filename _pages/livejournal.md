@@ -12,15 +12,15 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 
 #### ==Mon, 14 Dec 2026 — 11:49==
 
-**Disclaimer:** I know that whatever I am about to rant about is unfair, perhaps even outright wrong, and certainly something I should never say out loud. I hope I have the good sense to never do so.
+> Disclaimer: I know that whatever I am about to rant about is unfair, perhaps even outright wrong, and certainly something I should never say out loud.
 
 It is Day 15, the final day of Phase 1 of the Placement Drive. I am here in the office, the only one, sitting with a laptop on my lap and despair on my shoulders.
 
-And I feel envy. 
+And I feel *envy*. 
 
 Of everyone in general, and of one person in particular.
 
-Over the past five or six months, he seems to have achieved almost everything I had set out to. And I, in that very same span of time, have gotten nothing. He has the girl, the laurel from the hall, the rapport with the office, the respect of the seniors, a (so, so) well-deserved trip after Day 6. Everything, seemingly.
+Over the past five or six months, he seems to have achieved almost everything I had set out to. He has the girl, the laurel from the hall, the rapport with the office, the respect of the seniors, a (so, so) well-deserved trip after Day 6. Everything, seemingly.
 
 Meanwhile, here I am, on the final day, all alone, sitting in the office, having worked from the day's start till well after nightfall. Every day. Every single day.
 
@@ -32,7 +32,7 @@ Still in the office.
 
 Still working.
 
-**What a miserable bargain this has turned out to be.**
+*What a miserable bargain this has turned out to be. I hate it. So much.*
 
 #### ==Tue, 08 Dec 2026 — 09:27==
 
