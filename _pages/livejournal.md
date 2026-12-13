@@ -9,6 +9,31 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 
 ---
 <section class="entries" markdown="1">
+
+#### ==Mon, 14 Dec 2026 — 11:49==
+
+**Disclaimer:** I know that whatever I am about to rant about is unfair, perhaps even outright wrong, and certainly something I should never say out loud. I hope I have the good sense to never do so.
+
+It is Day 15, the final day of Phase 1 of the Placement Drive. I am here in the office, the only one, sitting with a laptop on my lap and despair on my shoulders.
+
+And I feel envy. 
+
+Of everyone in general, and of one person in particular.
+
+Over the past five or six months, he seems to have achieved almost everything I had set out to. And I, in that very same span of time, have gotten nothing. He has the girl, the laurel from the hall, the rapport with the office, the respect of the seniors, a (so, so) well-deserved trip after Day 6. Everything, seemingly.
+
+Meanwhile, here I am, on the final day, all alone, sitting in the office, having worked from the day's start till well after nightfall. Every day. Every single day.
+
+The hall hates me. Whatever little respect I might have had is gone. No friends left anywhere. The girl, and everything that comes with her, still fictitious.
+
+And still, I am here.
+
+Still in the office.
+
+Still working.
+
+**What a miserable bargain this has turned out to be.**
+
 #### ==Tue, 08 Dec 2026 — 09:27==
 
 First normal start to a day in such a long time. Alarm rings at 4:50. Up at 5. Shoes on at 5:30. 5K done by 7. Bathe and breakfast by 8. And onto work by 9. 
