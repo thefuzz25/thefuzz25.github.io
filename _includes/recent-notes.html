@@ -40,8 +40,7 @@ Exclude the currently opened note from the list.
   {% assign notes = notes_all %}
 {% endif %}
 
-
-{% assign show_dates_raw = include.show_dates | default: true %}
+{% assign show_dates_raw = include.show_dates | default: true, allow_false: true %}
 {% assign show_dates_str = show_dates_raw | downcase %}
 {% assign show_dates = show_dates_str != "false" and show_dates_str != "0" %}
 
