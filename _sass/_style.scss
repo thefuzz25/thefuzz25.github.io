@@ -141,11 +141,10 @@ img {
 }
 
 /* MOBILE SIDEBAR */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 700px) {
 
   #notes-entry-container side {
     display: block;
-    margin-top: 3em;
     padding: 1.25em;
     background: $color-box-background;
     border: 1px solid $color-border;
@@ -300,11 +299,13 @@ nav {
   font-size: 0.8em !important;
 }
 
+/*
 .backlink-box {
   background: $color-box-background;
   padding: 1em;
   border-radius: $border-radius;
 }
+*/
 
 code {
   background: #f5f5f5;
