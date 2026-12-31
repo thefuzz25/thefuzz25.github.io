@@ -5,7 +5,7 @@ type: note
 ---
 For a while, everything seems to exist in its own little compartment.
 
-But then, somewhere along the way, the days begin to blur. The hours dissolve.
+But then, somewhere along the way, the days begin to blur. The hours dissolved.
 
 This was the final stretch of our placement season. And everything, quite literally, happened all at once.
 
