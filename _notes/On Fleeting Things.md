@@ -1,11 +1,13 @@
 ---
-title: 🌱 It is you
+title: 🌱 On Fleeting Things
 date: 2026-03-15
 type: poem
 ---
 I’ve been thinking about how brief conversations can linger longer than they should. This is me sitting with one of those ==echoes==.
 
 ---
+### it is you
+
 
 > i hope it's you <br>
 though i don't know you yet <br>
