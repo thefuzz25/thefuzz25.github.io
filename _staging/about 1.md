@@ -9,7 +9,7 @@ permalink: /about
 
 **Thoughts**
 - [[archive|Archive]]
-- [[bookshelf|Bookshelf]]
+- [[reads|Bookshelf]]
 - [[livejournal|Live Journal]]
 
 **Work**
