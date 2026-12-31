@@ -1,7 +1,7 @@
 ---
 title: 🪦 The Things We Bury
 date: 2026-10-24
-type: note
+type: poem
 ---
 ### ==Ya'aburnee==[^1]
 

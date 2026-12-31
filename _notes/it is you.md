@@ -1,7 +1,7 @@
 ---
 title: 🪉 it is you
 date: 2026-03-15
-type: note
+type: poem
 ---
 I’ve been thinking about how brief conversations can linger longer than they should. This is me sitting with one of those ==echoes==.
 
