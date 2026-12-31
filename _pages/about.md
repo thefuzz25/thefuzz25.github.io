@@ -5,11 +5,11 @@ permalink: /about
 ---
 ### About me 
 
-<mark>I’m Faiz.</mark> Depending on when and where you met me, I’m either a student, an artist, or an athlete. This venture of mine is mostly an attempt to keep track of things before they disappear. 
+<mark>I’m Faiz.</mark> Depending on when and where you met me, I’m either a student, an artist, or an athlete. Most things on this website are a little bit of me, in one form or another.
 
 ### Around here
 
-Most things on this website are a little bit of me, in one form or another. You can find a lot in the [[archive|Archive]], though some are carefully put together while others are rather less so. There are things I’ve written, things I’ve read, things I’ve made, and things I’m still figuring out.
+You can find a lot in the **[[archive|Archive]]**, though some are carefully put together while others are rather less so. There are things I’ve written, things I’ve read, things I’ve made, and things I’m still figuring out.
 
 The distinction between them is not always particularly clear. And I’m quite alright with that.
 
