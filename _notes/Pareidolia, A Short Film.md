@@ -1,7 +1,7 @@
 ---
 title: 🎬 Pareidolia, A Short Film
 date: 2025-11-17
-type: note
+type: project
 ---
 ## The Film
 <p></p>

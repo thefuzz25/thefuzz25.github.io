@@ -2,6 +2,7 @@
 layout: page
 title: Scribbles
 permalink: /scribbles
+type: project
 ---
 ## Scribbles
 
