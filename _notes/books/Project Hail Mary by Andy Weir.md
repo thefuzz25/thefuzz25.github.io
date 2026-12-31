@@ -3,6 +3,9 @@ title: 📬 Project Hail Mary by Andy Weir
 date: 2026-03-16
 type: book
 ---
+> Started: March 2026
+> Finished: March 2026
+> Status: Completed
 ### Why I Picked It Up (Again)
 
 I mean,
