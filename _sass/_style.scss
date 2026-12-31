@@ -140,6 +140,51 @@ img {
   margin-bottom: 1em;
 }
 
+/* MOBILE SIDEBAR */
+@media screen and (max-width: 768px) {
+
+  #notes-entry-container side {
+    display: block;
+    margin-top: 3em;
+    padding: 1.25em;
+    background: $color-box-background;
+    border: 1px solid $color-border;
+    border-radius: $border-radius;
+    font-size: 0.95em !important;
+  }
+
+  .sidebar-section {
+    margin-bottom: 2em;
+  }
+
+  .sidebar-section:last-child {
+    margin-bottom: 0;
+  }
+
+  .sidebar-section h3 {
+    margin-top: 0;
+    margin-bottom: 0.8em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid $color-border;
+  }
+
+  .sidebar-section ul.no-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .sidebar-section .note-row {
+    margin-bottom: 0.4em;
+    line-height: 1.5;
+  }
+
+  .sidebar-section .currently-reading {
+    line-height: 1.7;
+  }
+
+}
+
 .video-wrapper {
   position: relative;
   width: 100%;
