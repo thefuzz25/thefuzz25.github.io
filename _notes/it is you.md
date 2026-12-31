@@ -1,5 +1,5 @@
 ---
-title: 🪉 it is you
+title: 🌱 It is you
 date: 2026-03-15
 type: poem
 ---
