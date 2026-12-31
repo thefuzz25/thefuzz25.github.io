@@ -6,7 +6,7 @@ permalink: /
 ---
 ### Latest
 
-{% include latest-card.html filter="note,book,ian,poem,project"%}
+{% include latest-card.html filter="note,poem,book,ian,project"%}
 
 ### Recent
 
