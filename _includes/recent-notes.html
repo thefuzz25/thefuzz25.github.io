@@ -1,23 +1,23 @@
 {% comment %}
 USAGE EXAMPLES:
-{% include recent-notes.html type=“journal” %}
-{% include recent-notes.html type=“journal” show_dates=false %}
-{% include recent-notes.html type=“journal” group_by_year=true show_dates=true %}
-{% include recent-notes.html type=“journal” limit=“20” group_by_year=true %}
+{% include recent-notes.html type="journal" %}
+{% include recent-notes.html type="journal" show_dates=false %}
+{% include recent-notes.html type="journal" group_by_year=true show_dates=true %}
+{% include recent-notes.html type="journal" limit="20" group_by_year=true %}
 {% endcomment %}
 
-{% assign raw_types = include.type | split: ‘,’ %}
-{% assign types = “” | split: “” %}
+{% assign raw_types = include.type | split: ',' %}
+{% assign types = "" | split: "" %}
 
 {% for t in raw_types %}
-{% assign trimmed = t | strip %}
-{% assign types = types | push: trimmed %}
+  {% assign trimmed = t | strip %}
+  {% assign types = types | push: trimmed %}
 {% endfor %}
 
 {% assign notes_all = site.notes
-| where_exp: “note”, “types contains note.type”
-| sort: “date”
-| reverse
+  | where_exp: "note", "types contains note.type"
+  | sort: "date"
+  | reverse
 %}
 
 {% comment %}
@@ -25,25 +25,26 @@ Exclude the currently opened note from the list.
 {% endcomment %}
 
 {% if page.url %}
-{% assign notes_all = notes_all
-| where_exp: “note”, “note.url != page.url”
-%}
+  {% assign notes_all = notes_all
+    | where_exp: "note", "note.url != page.url"
+  %}
 {% endif %}
 
 {% if include.limit %}
-{% assign notes = notes_all | slice: 0, include.limit %}
+  {% assign notes = notes_all | slice: 0, include.limit %}
 {% else %}
-{% assign notes = notes_all %}
+  {% assign notes = notes_all %}
 {% endif %}
 
 {% comment %}
-Show dates by default. Explicitly passing false or “false” hides them.
+Show dates by default.
+Explicitly passing false or "false" hides them.
 {% endcomment %}
 
-{% if include.show_dates == false or include.show_dates == “false” or include.show_dates == “0” %}
-{% assign show_dates = false %}
+{% if include.show_dates == false or include.show_dates == "false" or include.show_dates == "0" %}
+  {% assign show_dates = false %}
 {% else %}
-{% assign show_dates = true %}
+  {% assign show_dates = true %}
 {% endif %}
 
 {% assign group = include.group_by_year | default: false %}
@@ -52,54 +53,71 @@ Show dates by default. Explicitly passing false or “false” hides them.
 
 {% if group %}
 
-{% assign current_year = “” %}
+  {% assign current_year = "" %}
 
-{% for note in notes %}
+  {% for note in notes %}
 
-{% assign note_year = note.date | date: "%Y" %}
-{% if note_year != current_year %}
-  {% unless forloop.first %}
+    {% assign note_year = note.date | date: "%Y" %}
+
+    {% if note_year != current_year %}
+
+      {% unless forloop.first %}
+        </ul>
+      {% endunless %}
+
+      <h3 class="year-heading">{{ note_year }}</h3>
+
+      <ul class="no-bullets">
+
+      {% assign current_year = note_year %}
+
+    {% endif %}
+
+    <li class="note-row">
+
+      {% if show_dates %}
+        <span class="note-date-prefix">
+          {{ note.date | date: "%B %d" }}
+        </span>
+      {% endif %}
+
+      <span class="note-title-wrap">
+        <a class="internal-link note-title"
+           href="{{ site.baseurl }}{{ note.url }}">
+          {{ note.title }}
+        </a>
+      </span>
+
+    </li>
+
+  {% endfor %}
+
+  {% if notes.size > 0 %}
     </ul>
-  {% endunless %}
-  <h3 class="year-heading">{{ note_year }}</h3>
-  <ul class="no-bullets">
-  {% assign current_year = note_year %}
-{% endif %}
-<li class="note-row">
-  {% if show_dates %}
-    <span class="note-date-prefix">
-      {{ note.date | date: "%B %d" }}
-    </span>
   {% endif %}
-  <span class="note-title-wrap">
-    <a class="internal-link note-title"
-       href="{{ site.baseurl }}{{ note.url }}">
-      {{ note.title }}
-    </a>
-  </span>
-</li>
-
-{% endfor %}
 
 {% else %}
 
-{% for note in notes %}
+  {% for note in notes %}
 
-<li class="note-row">
-  {% if show_dates %}
-    <span class="note-date-prefix">
-      {{ note.date | date: "%Y · %m" }}
-    </span>
-  {% endif %}
-  <span class="note-title-wrap">
-    <a class="internal-link note-title"
-       href="{{ site.baseurl }}{{ note.url }}">
-      {{ note.title }}
-    </a>
-  </span>
-</li>
+    <li class="note-row">
 
-{% endfor %}
+      {% if show_dates %}
+        <span class="note-date-prefix">
+          {{ note.date | date: "%Y · %m" }}
+        </span>
+      {% endif %}
+
+      <span class="note-title-wrap">
+        <a class="internal-link note-title"
+           href="{{ site.baseurl }}{{ note.url }}">
+          {{ note.title }}
+        </a>
+      </span>
+
+    </li>
+
+  {% endfor %}
 
 {% endif %}
 
