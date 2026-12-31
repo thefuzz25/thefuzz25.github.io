@@ -12,4 +12,4 @@ A running collection of traits, habits, and ways of being I consider borrowing: 
 {% include latest-card.html filter="project" %}
 ###  All
 
-{% include recent-notes.html type="project" %}
+{% include recent-notes.html type="project" show_dates=false %}
