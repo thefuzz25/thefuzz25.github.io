@@ -11,6 +11,7 @@ permalink: /bookshelf
 
 - The Kite Runner by Khaled Hosseini
 - Sapiens by Yuval Noah Harari
+
 ### Upcoming
 
 - Shoe Dog by Phil Knight
