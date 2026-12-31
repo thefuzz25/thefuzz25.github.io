@@ -10,7 +10,7 @@ permalink: /
 
 ### Recent
 
-{% include recent-notes.html type="note, book" limit="5" %}
+{% include recent-notes.html type="note,book,poem,project" limit="5" %}
 
 ### Pick a path
 
