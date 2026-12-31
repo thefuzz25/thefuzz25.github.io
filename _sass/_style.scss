@@ -125,6 +125,22 @@ img {
   line-height: normal;
 }
 
+.sidebar-section ul.no-bullets {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.sidebar-section .note-row {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.sidebar-section h3 {
+  margin-bottom: 1em;
+  padding-bottom: 0.3em;
+}
+
 .video-wrapper {
   position: relative;
   width: 100%;
