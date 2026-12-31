@@ -4,6 +4,7 @@ title: Home
 id: home
 permalink: /
 ---
+<h1 id="latest" style="font-size: 60px;">Thoughts wander · Mistakes stay until I notice </h1>
 ### Latest
 
 {% include latest-card.html filter="note,book,ian,char"%}
