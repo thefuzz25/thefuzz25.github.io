@@ -1,5 +1,5 @@
 ---
-title: 🪬 Fikr
+title: 🪬 Fikr (فِکْر)
 date: 2026-12-31
 type: note
 ---

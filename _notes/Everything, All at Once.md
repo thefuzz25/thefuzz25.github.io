@@ -3,8 +3,6 @@ title: 🌊 Everything, All at Once
 date: 2026-12-08
 type: note
 ---
-> In progess.
-
 For a while, everything seems to exist in its own little compartment.
 
 But then, somewhere along the way, the days begin to blur. The hours dissolve.
@@ -25,7 +23,9 @@ I think that’s when the realisation hit.
 
 ### 2. The Onslaught
 
-> There is a particular kind of chaos that only reveals itself when too many things begin happening at the same time.
+There is a particular kind of chaos that only reveals itself when too many things begin happening at the same time.
+
+> In progess.
 
 ### 3. The (Bad) People
 
