@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Reads
-permalink: /reads
+title: Bookshelf
+permalink: /bookshelf
 ---
-## Reads
+## Bookshelf
 
 *Yadayadayada*... that's me when I skim through some of the books. But then there are also others, which are really good.
 

@@ -6,7 +6,7 @@ permalink: /
 ---
 ### Latest
 
-{% include latest-card.html filter="note,book,ian,char"%}
+{% include latest-card.html filter="note,book,ian,poem,project"%}
 
 ### Recent
 
@@ -15,6 +15,6 @@ permalink: /
 ### Pick a path
 
 - **[[essays|Essays]]**: Longer thoughts and loosely held opinions, usually at unnecessary length.
-- **[[verses|Verses]]**: Occasional attempts at sounding profound, and other things that rhyme (sometimes).
-- **[[reads|Reads]]**: Opinions (erm, mostly rants but still) on books I have read but not understood.
+- **[[poems|Poems]]**: Occasional attempts at sounding profound, and other things that rhyme (sometimes).
+- **[[bookshelf|Bookshelf]]**: Opinions (erm, mostly rants but still) on books I have read but not understood.
 - **[[projects|Projects]]**: Things I’ve attempted, with varying degrees of competence.

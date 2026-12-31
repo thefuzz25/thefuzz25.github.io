@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Verses
-permalink: /verses
+title: Poems
+permalink: /poems
 ---
-## Verses
+## Poems
 
-Sometimes it rhymes. Sometimes it means something. Occasionally both.
+Sometimes it rhymes. Sometimes it means something. Occasionally both (very occasionally).
 
 ### Latest
 
