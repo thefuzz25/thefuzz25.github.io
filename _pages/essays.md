@@ -5,7 +5,7 @@ permalink: /essays
 ---
 ## Essays
 
-A running collection of traits, habits, and ways of being I consider borrowing: from real people, fictional ones, and sometimes strangers.
+A little thinking out loud, except with paragraphs and considerably more editing.
 
 ### Latest
 
