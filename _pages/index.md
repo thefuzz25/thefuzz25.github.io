@@ -8,12 +8,13 @@ permalink: /
 
 {% include latest-card.html filter="note,book,ian,char"%}
 
-###  Recent
+### Recent
 
 {% include recent-notes.html type="note, book" limit="5" %}
 
 ### Pick a path
 
-- **[[archive|Archive]]**: All of my notes, some of which I might not even recall. So don't hold them against me.
-- **[[ian|In a Nutshell]]**: My year-in-reviews. Five years in the running now. Surprising.
-- **[[bookshelf|Bookshelf]]**: Opinions (erm, mostly rants but still) of books I have read but not understood.
+- **[[essays|Essays]]**: Longer thoughts and loosely held opinions, usually at unnecessary length.
+- **[[verses|Verses]]**: Occasional attempts at sounding profound, and other things that rhyme (sometimes).
+- **[[reads|Reads]]**: Opinions (erm, mostly rants but still) on books I have read but not understood.
+- **[[projects|Projects]]**: Things I’ve attempted, with varying degrees of competence.

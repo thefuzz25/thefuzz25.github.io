@@ -5,20 +5,17 @@ permalink: /about
 ---
 ### About me 
 
-<mark>I’m Faiz.</mark> Depending on when and where you met me, I’m either a student, an artist, or an athlete. This venture of mine is mostly an attempt to keep track of things before they disappear. A few links to explore:
+<mark>I’m Faiz.</mark> Depending on when and where you met me, I’m either a student, an artist, or an athlete. This venture of mine is mostly an attempt to keep track of things before they disappear. 
 
-**Thoughts**
-- [[archive|Archive]]
-- [[bookshelf|Bookshelf]]
-- [[livejournal|Live Journal]]
+### Around here
 
-**Work**
-- [[ian|In a Nutshell]]
-- [[scribbles|Scribbles]]
+Most things on this website are a little bit of me, in one form or another. You can find a lot in the [[archive|Archive]], though some are carefully put together while others are rather less so. There are things I’ve written, things I’ve read, things I’ve made, and things I’m still figuring out.
 
-### Meanwhile
+The distinction between them is not always particularly clear. And I’m quite alright with that.
 
-You can reach out to me at:
+### Elsewhere
+
+If you’d like to find me outside this little corner of the internet:
 
 - **Mail:** [sfrzaidi25@gmail.com](mailto:sfrzaidi25@gmail.com)
 - **Tel:** [+91 73862 95387](tel:7386395397)
