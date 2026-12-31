@@ -20,6 +20,8 @@ And I feel *envy*.
 
 Of everyone in general, and of one person in particular.
 
+And the embarrassing part is, I have absolutely nothing against him. He’s a really good friend, and I genuinely want all these things for him. Which makes feeling this way all the more embarrassing to admit.
+
 Over the past five or six months, he seems to have achieved almost everything I had set out to. He has the girl, the laurel from the hall, the rapport with the office, the respect of the seniors, a (so, so) well-deserved trip after Day 6. Everything, seemingly.
 
 Meanwhile, here I am, all alone, sitting in the office, having worked from the day's start till well after nightfall. Every day. Every single day.
