@@ -3,6 +3,13 @@ title: 📬 The Day of the Jackal by Frederick Forsyth
 date: 2026-02-27
 type: book
 ---
+> Author: Frederick Forsyth
+> 
+> Finished: February 2026
+> 
+> Status: Completed
+
+
 ### Why I picked it up
 
 Maybe because,

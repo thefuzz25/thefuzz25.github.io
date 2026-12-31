@@ -3,6 +3,13 @@ title: 📬 The Fourth K by Mario Puzo
 date: 2025-12-06
 type: book
 ---
+> Author: Mario Puzo
+> 
+> Finished: November 2025
+> 
+> Status: Abandoned
+
+
 ### Why I picked it up
 A couple of reasons:
 - I already had the book at home, courtesy of Dad having read it ages ago.

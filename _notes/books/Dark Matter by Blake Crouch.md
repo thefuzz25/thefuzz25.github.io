@@ -3,7 +3,12 @@ title: 📬 Dark Matter by Blake Crouch
 date: 2026-04-28
 type: book
 ---
-> Still in work.
+> Author: Blake Crouch
+> 
+> Finished: April 2026
+> 
+> Status: Completed
+
 
 ### Why I picked it up
 

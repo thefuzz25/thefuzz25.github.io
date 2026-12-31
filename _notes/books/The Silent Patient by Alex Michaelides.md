@@ -3,6 +3,13 @@ title: 📬 The Silent Patient by Alex Michaelides
 date: 2025-12-20
 type: book
 ---
+> Author: Alex Michaelides
+> 
+> Finished: December 2025
+> 
+> Status: Completed
+
+
 ### Why I picked it up
 Because... coincidence.
 - More than one person recommended _The Silent Patient_ to me, more than once, and all within the last month. At some point you just give in.

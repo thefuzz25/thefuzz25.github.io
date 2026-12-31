@@ -3,6 +3,13 @@ title: 📬 Veronika Decides to Die by Paulo Coelho
 date: 2026-01-15
 type: book
 ---
+> Author: Paulo Coelho
+> 
+> Finished: January 2026
+> 
+> Status: Abandoned
+
+
 ### Why I picked it up
 
 Uhh,

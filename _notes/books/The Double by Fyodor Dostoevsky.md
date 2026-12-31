@@ -3,6 +3,13 @@ title: 📬 The Double by Fyodor Dostoevsky
 date: 2025-10-04
 type: book
 ---
+> Author: Fyodor Dostoevsky
+> 
+> Finished: September 2025
+> 
+> Status: Completed
+
+
 ### Why I picked it up
 
 Reasons threefold:
