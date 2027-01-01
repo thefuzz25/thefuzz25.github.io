@@ -10,7 +10,7 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 ---
 <section class="entries" markdown="1">
 
-#### ==Fri, 01 Jan 2027 — 00:57==
+#### ==Fri, 01 Jan 2027 | 00:57==
 
 > Starting a new life today, bye.
 
