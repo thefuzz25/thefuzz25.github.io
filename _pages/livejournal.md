@@ -10,7 +10,7 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 ---
 <section class="entries" markdown="1">
 
-#### ==Fri, 01 Jan 2027 | 00:57==
+#### ==Fri, 01 Jan 2027 — 00:57==
 
 > Starting a new life today, bye.
 
@@ -830,7 +830,7 @@ document.addEventListener("DOMContentLoaded", function() {
     message.style.marginTop = '2em';
     message.style.color = 'grey';
 	message.style.fontSize = '0.8em';
-    message.textContent = "Not all words are meant for first glance. Append `#` followed by the title of my favorite novel to the link to continue.";
+    message.textContent = "You really shouldn't wish to read further. Although if you do know me that well, append `#` followed by the title of my favorite novel to the link to continue";
     entriesContainer.appendChild(message);
   }
 });
