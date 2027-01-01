@@ -9,7 +9,7 @@ permalink: /about
 
 ### Around here
 
-You can find a lot in the [[archive|Archive]]. There are things I’ve written, things I’ve read, things I’ve made, and things I’m still figuring out.
+You can find a lot in the [[archive|Archive]] and then some in the [[livejournal|Journal]] (although I wouldn't suggest the latter). There are things I’ve written, things I’ve read, things I’ve made, and things I’m still figuring out.
 
 The distinction between them is not always particularly clear. But I’m quite alright with that (and by that, I mean you should be too).
 
