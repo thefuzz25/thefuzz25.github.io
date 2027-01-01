@@ -68,7 +68,18 @@ And I said _yes_.
 
 Not because of the people who complete me, but because of those who'll bring it crashing down.
 
-#### ==Sat, 05 Dec 2026 — 02:57==
+
+#### ==Fri, 04 Dec 2026 — 22:57==
+
+> 'When two elephants fight, it is the grass that suffers.'
+
+Fuck it. Fuck all of it.
+
+They got me to apologize publicly in front of everyone. But that's okay. What wasn't okay was that they got me to say aloud a fucking oath. They got us to fucking remove our hoodies. They fucking blamed us for an attempted suicide. 
+
+That is what is not okay. That is what I cannot stand by. That is what I shall not stand by.
+
+#### ==Thu, 03 Dec 2026 — 00:46==
 
 And I did get through it, eventually.
 
@@ -76,7 +87,7 @@ Everything in the past one week did end up in absolute ruins but it was all wort
 
 #### ==Thu, 19 Nov 2026 — 03:36==
 
->"Heavy is the head that wears the crown, may God forgive when he's looking down."
+>'Heavy is the head that wears the crown, may God forgive when he's looking down.'
 
 The past couple of days have been brutal. Unfathomably brutal. No sleep, all work and not to mention the endsems that are heading towards absolute ruins. But this ain't the moment to buckle and look for a shoulder to cry on (no matter how much I feel like it). 
 
@@ -159,6 +170,10 @@ Perhaps that's the cruelest part.
 
 It hurts. So much.
 
+#### ==Mon, 12 Oct 2026 — 03:38==
+
+**Limerence** (pronounced LIM-er-uhns): an intense, almost obsessive longing for someone to return your feelings.
+
 #### ==Thu, 01 Oct 2026 — 23:27==
 
 Man, I love my friends.
@@ -179,11 +194,19 @@ There's something almost unbelievable about finding someone who speaks a languag
 
 I suppose I'd forgotten what it felt like to be understood. So nice.
 
+#### ==Tue, 22 Sept 2026 — 05:43==
+
+> 'How can I blame the wind for the mess it made, if it was me who opened the window.'
+
+*~ Mahmoud Darwish*
+
+Context: The mid-semesters start in three hours.
+
 #### ==Fri, 04 Sept 2026 — 02:56==
 
 >'Your worst sin is that you have destroyed and betrayed yourself for nothing.'
 
-~ _Fyodor Dostoevsky_
+_~ Fyodor Dostoevsky_
 
 And I fucking feel like I have.
 
