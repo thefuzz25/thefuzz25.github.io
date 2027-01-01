@@ -22,6 +22,12 @@ And there I lie, on the couch in my living room, on the night of January first. 
 
 I have a strange fondness for brackets. A lot of people use them for a lot of different purposes. For me, it’s satire (mostly; other times, it’s just my inability to express things in a structured manner, so I cram them in like I did here). Whenever an essay starts sounding like a sermon or a story loses its way, a bracket can help bring the reader back. It’s a bit like being at someone’s house and wanting to see what’s on their fridge before seeing the rest of the house.
 
+#### ==Sat, 26 Dec 2026 — 01:11==
+
+> 'Blood is thicker than water.'
+
+Cliché, perhaps. But there is something to be said about the people who stick around, put up with you, and show up anytime it matters. Flaws, disagreements and all. 
+
 #### ==Fri, 18 Dec 2026 — 14:38==
 
 **Onism** (pronounced _OH-nizm_): feeling the quiet frustration of being stuck in one place, acutely aware of all the destinations you're missing out on.
