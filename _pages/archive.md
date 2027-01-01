@@ -9,4 +9,4 @@ permalink: /archive
 
 ### Here you go
 
-{% include recent-notes.html type="note, book" group_by_year="true" limit="100" %}
+{% include recent-notes.html type="note,book,poem,project" group_by_year="true" limit="100" %}

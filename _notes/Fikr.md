@@ -39,8 +39,8 @@ The two brothers in the story weren’t particularly concerned about the grain. 
 
 We spend a considerable amount of time accounting for them through the things that are visible: conversations, meetings, photographs, occasional disasters and the like. But there is an entire dimension of a relationship that exists outside these interactions, in thoughts that are never communicated and concerns that are never necessarily expressed.
 
-Looking back, I suppose these are the relationships I find myself returning to. Not because they necessarily occupied the most hours of my time, but because they occupied a part of my mind that, in hindsight, mattered considerably more.
+Looking back, these are the relationships I find myself returning to. Not because they necessarily occupied the most hours of my time, but because they occupied a part of my mind that, in hindsight, mattered considerably more.
 
-Three relationships. Three different directions in which _fikr_ travelled for me. And somewhere between that thought and the worry that follows, I suppose, is where we find a little bit of love.
+Three relationships. Three different directions in which _fikr_ travelled for me. And somewhere between that thought and the worry that follows, I'd say, is where we can find a little bit of love.
 
 [^1]: You can find the paper which traces the story’s different versions and origins [here](https://www.academia.edu/35231140/Vered_Tohar_The_Loyal_Brothers_A_Folk_Legend_in_Transition_Fabula_Journal_of_Folktale_Studies_58_no_3_4_2017_256_270?utm_source=chatgpt.com)
