@@ -5,7 +5,7 @@ permalink: /livejournal
 ---
 ## Live Journal
 
-Big words, the right mood, and some semblance of sanity are rare; in college, even more so. This journal started sometime back in August 2025, right after a rewatch of _The Social Network_. And even though it started as a whim; over time, turned into a record of moods, days, and musings.
+This rip-off *self-indulgent digital-but-somehow-personal* journal started sometime back in August 2025, right after a rewatch of _The Social Network_. And even though it started as a whim; over time, turned into a record of moods, days, and musings.
 
 ---
 <section class="entries" markdown="1">
