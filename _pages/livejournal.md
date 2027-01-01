@@ -81,7 +81,7 @@ Not because of the people who complete me, but because of those who'll bring it 
 
 Fuck it. Fuck all of it.
 
-They got me to apologize publicly in front of everyone. But that's okay. What wasn't okay was that they got me to say aloud a fucking oath. They got us to fucking remove our hoodies. They fucking blamed us for an attempted suicide. 
+They threatened me with a termination. They got me to apologize publicly. But that's okay. What wasn't okay was that they got me to say aloud a fucking oath. They got us to fucking remove our hoodies. They fucking blamed us for an attempted suicide. 
 
 That is what is not okay. That is what I cannot stand by. That is what I shall not stand by.
 
