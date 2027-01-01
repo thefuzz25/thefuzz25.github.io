@@ -10,6 +10,22 @@ Big words, the right mood, and some semblance of sanity are rare; in college, ev
 ---
 <section class="entries" markdown="1">
 
+#### ==Fri, 01 Jan 2027 — 00:57==
+
+> Starting a new life today, bye.
+
+
+Well, not exactly. The first thing you need to do, my dear reader, in order to start a new life, issssss… leave the old one behind. 
+
+And there I lie, on the couch in my living room, on the night of January first. Writing texts to all the people and relationships that I couldn’t do justice to. A grateful urf thank you urf sorry note, disguised and personalised for each one of them. At least this way, I won’t carry the guilt into the coming year. I think.
+#### ==Mon, 28 Dec 2026 — 19:19==
+
+I have a strange fondness for brackets. A lot of people use them for a lot of different purposes. For me, it’s satire (mostly; other times, it’s just my inability to express things in a structured manner, so I cram them in like I did here). Whenever an essay starts sounding like a sermon or a story loses its way, a bracket can help bring the reader back. It’s a bit like being at someone’s house and wanting to see what’s on their fridge before seeing the rest of the house.
+
+#### ==Fri, 18 Dec 2026 — 14:38==
+
+**Onism** (pronounced _OH-nizm_): feeling the quiet frustration of being stuck in one place, acutely aware of all the destinations you're missing out on.
+
 #### ==Mon, 14 Dec 2026 — 11:49==
 
 > Disclaimer: I know that whatever I am about to rant about is unfair, perhaps even outright wrong, and certainly something I should never say out loud.
