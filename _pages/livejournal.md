@@ -9,6 +9,16 @@ This rip-off *self-indulgent digital-but-somehow-personal* journal started somet
 
 ---
 <section class="entries" markdown="1">
+#### ==Sat, 02 Jan 2027 — 20:05==
+
+> 'Blood is thicker than water, but that doesn’t make it any less capable of drowning you.'
+
+I am so fed up. Stuck between a mother who always plays the victim and a father who seems to live in his own reality. They’ve never quite understood what should and shouldn’t be shared with their children. Half the reason I’m as mature as I am today is them, and not in a good way.
+
+But when all of this starts rubbing off on my sister, that scars me so, so much. I am so fed up.
+
+Just want to go back to college. This, unfortunately, shall never get old.
+
 
 #### ==Fri, 01 Jan 2027 — 00:57==
 
