@@ -9,6 +9,14 @@ This rip-off *self-indulgent digital-but-somehow-personal* journal started somet
 
 ---
 <section class="entries" markdown="1">
+#### ==Sat, 02 Jan 2027 — 20:25==
+
+Breathe.
+
+There are other people in this world who've had it as bad as you. And they got through it. So will you.
+
+Just breathe.
+
 #### ==Sat, 02 Jan 2027 — 20:05==
 
 > 'Blood is thicker than water, but that doesn’t make it any less capable of drowning you.'
