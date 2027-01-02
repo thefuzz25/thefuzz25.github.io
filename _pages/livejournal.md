@@ -5,7 +5,7 @@ permalink: /livejournal
 ---
 ## Live Journal
 
-This rip-off *self-indulgent digital-but-somehow-personal* journal started sometime back in August 2025, right after a rewatch of _The Social Network_. And even though it started as a whim; over time, turned into a record of moods, days, and musings.
+This *occasionally-incoherent self-indulgent digital-but-somehow-personal* journal started sometime back in August 2025, right after a rewatch of _The Social Network_. And even though it started as a whim; over time, turned into a record of moods, days, and musings.
 
 ---
 <section class="entries" markdown="1">
