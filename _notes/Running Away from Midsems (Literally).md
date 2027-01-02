@@ -1,8 +1,11 @@
 ---
 title: 🏃🏻 Running Away from Midsems (Literally)
 date: 2025-02-26
-type: note
+type: project
 ---
+> An experiment in making procrastination productive.
+
+
 ### What Actually Went Down
 
 **Prior:** The midsems are to begin tomorrow and I have a questionable plan. But before you label me a ~~genius~~ lunatic , hear me out — KGP's annual 20K campus run is coming up right after exams. Soooooo, in order to get some miles in, I’m planning to run a 5K after every paper. Because why not? It'll give me a much needed outlet for the mental frustration in addition to the physical preparation to go back to the desk and study. Well, that's the idea. Let's see how it goes 🤞🏻. 

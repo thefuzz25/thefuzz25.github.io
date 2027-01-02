@@ -9,6 +9,16 @@ This *occasionally-incoherent self-indulgent digital-but-somehow-personal* journ
 
 ---
 <section class="entries" markdown="1">
+#### ==Wed, 06 Jan 2027 — 11:32==
+
+Started learning the art of writing Haikus. Since I have added a 'Projects' page to my blog, we might as well experiment with things. This *Japanese* art form is Victim No. 1.
+
+First impression: low maintenance, easy inspiration, quick to write. 
+
+Second impression: not so easy, needs practice, still fun.
+
+I like it.
+
 #### ==Sat, 02 Jan 2027 — 20:25==
 
 Breathe.
@@ -21,7 +31,7 @@ Just breathe.
 
 > 'Blood is thicker than water, but that doesn’t make it any less capable of drowning you.'
 
-I am so fed up. Stuck between a mother who always plays the victim and a father who seems to live in his own reality. They’ve never quite understood what should and shouldn’t be shared with their children. Half the reason I’m as mature as I am today is them, and not in a good way.
+I am so fed up. Stuck between mum who always plays the victim and dad who seems to live in a delusion of his own. They’ve never quite understood what should and shouldn’t be shared with their children. You know, half the reason I’m as mature as I am today is *them*, and not in a good way.
 
 But when all of this starts rubbing off on my sister, that scars me so, so much. I am so fed up.
 

@@ -3,6 +3,10 @@ title: 🧑🏻‍🎨 Medium Studies
 date: 2026-01-10
 type: project
 ---
+> An experiment in artistic exploration, happy accidents and occasional disasters.
+
+### The Premise
+
 An ongoing collection of faces, each approached with a different medium. A little experiment in getting acquainted with everything from graphite and charcoal to soft pastels (not *everything*, duh, just whatever catches my fancy). Some turn out better than others. That’s rather the point.
 
 #### 06 · Soft Pastels

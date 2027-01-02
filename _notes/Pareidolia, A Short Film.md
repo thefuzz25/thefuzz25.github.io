@@ -3,6 +3,8 @@ title: 🎬 Pareidolia, A Short Film
 date: 2025-11-17
 type: project
 ---
+> An experiment in bringing an idea to life with whatever we had lying around.
+
 ## The Film
 <p></p>
  
