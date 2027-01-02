@@ -5,7 +5,7 @@ type: book
 ---
 > Author: Mario Puzo
 > 
-> Finished: November 2025
+> Finished: DNF
 > 
 > Status: Abandoned
 

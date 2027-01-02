@@ -5,7 +5,7 @@ type: book
 ---
 > Author: Paulo Coelho
 > 
-> Finished: January 2026
+> Finished: DNF
 > 
 > Status: Abandoned
 
